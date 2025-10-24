@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1AtividadeApp.MainPage"
+             Background="Beige">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="log.png"
+                HeightRequest="250"
+                SemanticProperties.Description="dot net bot in a race car number eight" />
+
+            <Label
+                Text="Sushisquis" TextColor="Red"
+               FontAttributes="Bold"
+                HorizontalOptions="Center"
+                FontSize="30"/>
+
+            <Label
+                Text="Seja bem-vindo ao melhor sushi na palma da sua mão!!" TextColor="DarkRed"
+                HorizontalOptions="Center" FontSize="18" FontAttributes="Italic" />
+            <Button
+                x:Name="CounterBtn"
+                Text="Login" TextColor="White" FontAttributes="Bold"
+                CornerRadius="20"
+                BackgroundColor="Coral"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
